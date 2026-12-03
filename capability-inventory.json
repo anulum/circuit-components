@@ -1,0 +1,12 @@
+{
+  "capabilities": [],
+  "claims": [],
+  "evidence_maturity": "architecture_only",
+  "lifecycle": "local_scaffold",
+  "qualified_owned_schema_ids": [],
+  "repository_name": "CIRCUIT-COMPONENTS",
+  "source_metadata": {
+    "path": "repository-domain.json",
+    "sha256": "739dfb3c5c83b0526d3ee40ad8e68ce7b0605618a27a0434f909304f93f77a3c"
+  }
+}

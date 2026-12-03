@@ -1,0 +1,19 @@
+{
+  "creators": [
+    {
+      "affiliation": "ANULUM",
+      "name": "Šotek, Miroslav",
+      "orcid": "0009-0009-3560-0851"
+    }
+  ],
+  "description": "Architecture-only repository validation tooling and design for checkable electronic part identity: approved vendors, parametric limits and datasheet provenance, typed schematic symbols, IPC-7351 footprints, derating profiles and behavioural model bindings. No part registry, footprint generator, derating checker or qualified record schema is released.",
+  "keywords": [
+    "electronic components",
+    "IPC-7351 footprints",
+    "part provenance",
+    "evidence provenance"
+  ],
+  "license": "AGPL-3.0-or-later",
+  "title": "Circuit Components",
+  "upload_type": "software"
+}

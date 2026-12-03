@@ -1,0 +1,128 @@
+<!--
+SPDX-License-Identifier: AGPL-3.0-or-later
+Commercial license available
+© Concepts 1996–2026 Miroslav Šotek. All rights reserved.
+© Code 2020–2026 Miroslav Šotek. All rights reserved.
+ORCID: 0009-0009-3560-0851
+Contact: www.anulum.li | protoscience@anulum.li
+CIRCUIT-COMPONENTS — repository foundation
+-->
+
+# Circuit Components
+
+Circuit Components is being built to give every electronic part one checkable identity, deterministically and without machine learning in any decision. That identity covers:
+
+- the manufacturer part number;
+- the approved vendors;
+- the parametric limits;
+- the lifecycle, RoHS and REACH state;
+- the datasheet it was read from, held by digest.
+
+On that identity it binds:
+
+- typed schematic symbols;
+- IPC-7351 footprints with their 3D bodies;
+- derating profiles for cryogenic, high-voltage pulsed, radiation and thermal regimes;
+- behavioural models (SPICE, IBIS, Touchstone and thermal resistance), each with its validity range.
+
+This checkout contains repository validation tooling and documentation only. Full foundation qualification is in progress. There is no installed part registry, footprint generator, derating checker or qualified record schema.
+
+**What does not exist yet:**
+- a part-identity importer, symbol or footprint generator, or library checker;
+- a derating or model-validity checker;
+- a registered runtime record schema;
+- any symbol, footprint or 3D-body library.
+
+## Boundary
+
+**What this project owns:**
+
+| Record | Scope |
+|---|---|
+| Part record | Manufacturer part number and manufacturer, approved vendor list, parametric bounds, lifecycle and RoHS/REACH state, and the digest of the datasheet each value was read from |
+| Symbol | Typed schematic symbol: units, pins, electrical pin classes, and power and isolation tags |
+| IPC-7351 footprint | Padstack, courtyard, silkscreen, paste aperture, zero-rotation orientation and polarity marker, and the binding to a 3D mechanical body |
+| Derating profile | Limits for cryogenic, high-voltage pulsed, radiation and thermal regimes, each bound to the equipment owner that sets it; a limit nobody has set stays unqualified |
+| Behavioural model binding | Digest-pinned SPICE subcircuits, IBIS or IBIS-AMI models, Touchstone S-parameters and thermal-resistance models, with their pin maps and validity envelopes |
+
+**Static imports:** only Circuit Core and Circuit Technology.
+
+**Records read without importing domain code:**
+
+| Source | Records consumed |
+|---|---|
+| Circuit Core and Circuit Technology | entity references, design views, approvals, technology profiles and board profiles |
+| Circuit Manufacturing | supplier hand-offs and material state, as evidence for approved vendors |
+| Circuit Devices | compact device models that a behavioural model binding may cite |
+
+**Capability registration and handoffs:**
+- It registers its tool-profile manifest with Circuit Core.
+- It feeds:
+  - symbols and part identities to Circuit Schematics;
+  - footprints and 3D bodies to Circuit PCB;
+  - derating profiles to Circuit Power And Interlocks;
+  - behavioural models to Circuit Analog, Circuit Mixed-Signal and Circuit PCB;
+  - zero-rotation orientations to Circuit Automation for placement programmes;
+  - part identities to Circuit Assembly for bills of materials and to Circuit Manufacturing for traceability.
+
+**Explicit non-claims and operating boundaries:**
+- Every identity, library and derating check is deterministic and uses no machine learning.
+- Vendor datasheets, models and standards are referenced by digest and are never redistributed here.
+- `KiCad` (`GPL-3.0`) executes strictly as a separate child process over file boundaries.
+- A derating profile is not a qualification of the part for its regime. A part identity check does not detect a counterfeit part; incoming inspection does.
+
+## Current tooling
+
+Repository controls inspect:
+- metadata and source attribution;
+- workflows and dependency alignment;
+- native documentation and repository inventory;
+- preflight orchestration.
+
+Metadata declares architecture-only maturity with empty implemented domain capability and claim inventories.
+
+- Use the exact environment in [Contributing](CONTRIBUTING.md).
+- Full CI and preflight belong in CI or in an explicitly admitted pre-push environment.
+- See [Validation](VALIDATION.md) for the maintained validation scope.
+
+## Intended evidence
+
+Every future domain artefact will carry:
+- the platform's common provenance envelope;
+- its source and environment digests;
+- its confidentiality compartment;
+- its explicit verification boundary.
+
+None of the planned record schemas is registered or qualified by this foundation.
+
+## Documentation and support
+
+Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
+
+**Not claimed:**
+- a hosted service, released package or DOI;
+- a public CI status;
+- a part qualification, a library release or a supplier approval.
+
+## Licence
+
+Source is licensed under [AGPL-3.0-or-later](LICENSE). Hardware design files, such as symbol, footprint and 3D-body libraries, will be licensed under CERN-OHL-S-2.0 when the first of them is added. A commercial licence is available for both through the contact in [NOTICE](NOTICE.md).
+
+![ANULUM](docs/assets/anulum_logo_company.jpg)
+
+![Fortis Studio](docs/assets/fortis_studio_logo.jpg)
+
+## Text and data mining reservation
+The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
+works in this repository for text and data mining, including the collection of
+this content for, and its use in, training, fine-tuning or evaluating machine
+learning and artificial intelligence models, in accordance with Article 4(3) of
+Directive (EU) 2019/790 and the national provisions transposing it.
+
+No permission for such use has been granted beyond what the licence in
+`LICENSE` grants. This reservation does not change that licence: uses the
+licence permits remain permitted on its terms, including its attribution and
+share-alike conditions.
+
+Reservation made on 2026-12-03. Requests for permission: contact the
+rightsholder through the contact listed in this repository.
