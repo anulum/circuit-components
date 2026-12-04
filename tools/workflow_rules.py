@@ -12,7 +12,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 from pathlib import Path
 
-PROVENANCE_SHA256 = "aca1b954b2714b092431f3cc711008179cfd72a303ba2588c6932596aa1b8aad"
+PROVENANCE_SHA256 = "dd907a016a3f80a4c5644386cd55f5cb087afaf4783391a5544a9d8bada4fa95"
 ROLES = {
     "ci.yml": "correctness",
     "pre-commit.yml": "hook-parity",
