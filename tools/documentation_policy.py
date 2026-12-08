@@ -18,7 +18,7 @@ from pathlib import Path
 
 MAX_BYTES = 2_097_152
 SELECTED_INPUTS = {
-    "mkdocs.yml": "7b8fede8f746a0f45e830c130b014aec9f2e9c8f905d415c629ca94cd2ff29c6",
+    "mkdocs.yml": "d46625f41506ac56e6ad23ffd1d47cbe33c23135e9e0d7f92a7459510407b90c",
     "tools/documentation_hooks.py": "0cd5b10b2d4547ec8fe0e9b738a26d731caed21d362ca3a0ce293526253ba61b",
     "CITATION.cff": "e4a5bc862fba9a934db38f7857f44c7ac95683693ab976fd1ae961204f8d95c1",
     ".zenodo.json": "45effba6526c7d13cbbb2682886c7b85972c0a80d9bb96b2bfa2946ba19af492",
@@ -28,10 +28,12 @@ ROOT_DOCUMENTS = frozenset(
         "ARCHITECTURE.md",
         "CHANGELOG.md",
         "CODE_OF_CONDUCT.md",
+        "COMPLIANCE.md",
         "CONTRIBUTING.md",
         "CONTRIBUTORS.md",
         "GOVERNANCE.md",
         "NOTICE.md",
+        "PRACTICES.md",
         "README.md",
         "ROADMAP.md",
         "SECURITY.md",
