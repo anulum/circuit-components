@@ -20,6 +20,7 @@ CIRCUIT-COMPONENTS — repository foundation
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/circuit-components)](https://api.reuse.software/info/github.com/anulum/circuit-components)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17617/badge)](https://www.bestpractices.dev/projects/17617)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24985169.svg)](https://doi.org/10.5281/zenodo.24985169)
 
 Circuit Components is being built to give every electronic part one checkable identity, deterministically and without machine learning in any decision. That identity covers:
 
@@ -117,7 +118,7 @@ None of the planned record schemas is registered or qualified by this foundation
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
-- a hosted service, released package or DOI;
+- a hosted service or released package;
 - a part qualification, a library release or a supplier approval.
 
 ## Licence
