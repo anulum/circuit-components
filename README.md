@@ -46,6 +46,7 @@ Circuit Components is part of the **SC Neuromorphic Computing Systems** group (S
 This checkout contains repository validation tooling and documentation only. Full foundation qualification is in progress. There is no installed part registry, footprint generator, derating checker or qualified record schema.
 
 **What does not exist yet:**
+
 - a part-identity importer, symbol or footprint generator, or library checker;
 - a derating or model-validity checker;
 - a registered runtime record schema;
@@ -74,6 +75,7 @@ This checkout contains repository validation tooling and documentation only. Ful
 | Circuit Devices | compact device models that a behavioural model binding may cite |
 
 **Capability registration and handoffs:**
+
 - It registers its tool-profile manifest with Circuit Core.
 - It feeds:
   - symbols and part identities to Circuit Schematics;
@@ -84,6 +86,7 @@ This checkout contains repository validation tooling and documentation only. Ful
   - part identities to Circuit Assembly for bills of materials and to Circuit Manufacturing for traceability.
 
 **Explicit non-claims and operating boundaries:**
+
 - Every identity, library and derating check is deterministic and uses no machine learning.
 - Vendor datasheets, models and standards are referenced by digest and are never redistributed here.
 - `KiCad` (`GPL-3.0`) executes strictly as a separate child process over file boundaries.
@@ -92,6 +95,7 @@ This checkout contains repository validation tooling and documentation only. Ful
 ## Current tooling
 
 Repository controls inspect:
+
 - metadata and source attribution;
 - workflows and dependency alignment;
 - native documentation and repository inventory;
@@ -106,6 +110,7 @@ Metadata declares architecture-only maturity with empty implemented domain capab
 ## Intended evidence
 
 Every future domain artefact will carry:
+
 - the platform's common provenance envelope;
 - its source and environment digests;
 - its confidentiality compartment;
@@ -118,6 +123,7 @@ None of the planned record schemas is registered or qualified by this foundation
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
+
 - a hosted service or released package;
 - a part qualification, a library release or a supplier approval.
 
@@ -151,6 +157,7 @@ Source is licensed under [AGPL-3.0-or-later](LICENSE). Hardware design files, su
 </p>
 
 ## Text and data mining reservation
+
 The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
 works in this repository for text and data mining, including the collection of
 this content for, and its use in, training, fine-tuning or evaluating machine

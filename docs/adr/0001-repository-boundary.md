@@ -24,6 +24,7 @@ These faults all start at the part itself, before any schematic exists. So the p
 ## Decision
 
 **What Circuit Components owns:**
+
 - part record;
 - symbol;
 - IPC-7351 footprint;
@@ -49,6 +50,7 @@ These faults all start at the part itself, before any schematic exists. So the p
 **What it cannot qualify:** unimplemented schemas, libraries, physical parts or supplier approvals.
 
 **Architectural consequences:**
+
 - Every later stage refers to a part by its identity, never by a free-text value.
 - `KiCad` runs strictly in a separate process.
 - Hardware design libraries take the CERN-OHL-S-2.0 licence when they are added.

@@ -16,10 +16,10 @@
   "qualified_owned_schema_ids": [],
   "repository_name": "CIRCUIT-COMPONENTS",
   "tooling_python": {
-    "actual_version": "3.13.16",
+    "actual_version": "3.13.18",
     "design_baseline": "3.13",
-    "development_lock_sha256": "de34ea6815278c90bc47805b68a75387fa365fe0f4560b1755a9d6a6201f6ab3",
-    "supported_range": ">=3.13.16,<3.14"
+    "development_lock_sha256": "da207b15e0658c30ce06337281a61a56bc2887b867919e3b2452f4c7ff22412b",
+    "supported_range": ">=3.13.18,<3.14"
   },
   "validation_profile": {
     "id": "gotm.enterprise-repository-tier0.local-scaffold",

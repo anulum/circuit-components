@@ -10,7 +10,7 @@ CIRCUIT-COMPONENTS — repository foundation
 
 # Support
 
-For questions about project scope, licensing or contributions, contact Miroslav Šotek, ANULUM, at protoscience@anulum.li.
+For questions about project scope, licensing or contributions, contact Miroslav Šotek, ANULUM, at <protoscience@anulum.li>.
 
 The repository foundation is under construction. There is no released package, part-identity service, installation support commitment or qualified part library. Do not rely on planned records for a part selection, derating, supplier or qualification decision.
 

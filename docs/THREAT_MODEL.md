@@ -23,11 +23,13 @@ Foundation qualification is in progress.
 ## Future domain inputs
 
 **Supplied data, with no authority.** The following inputs are treated strictly as supplied data:
+
 - manufacturer and distributor part data;
 - datasheets, application notes and errata;
 - vendor symbols, footprints, 3D bodies and behavioural models.
 
 They grant no authority to:
+
 - approve a vendor or a part without supplier evidence;
 - qualify a part for a regime without its equipment owner's evidence;
 - link `GPL` library tools in-process or spend.

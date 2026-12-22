@@ -13,6 +13,7 @@ CIRCUIT-COMPONENTS — repository foundation
 ## Current foundation
 
 **Being qualified:**
+
 - repository identity and legal texts;
 - architecture and governance;
 - native documentation;
@@ -31,12 +32,14 @@ CIRCUIT-COMPONENTS — repository foundation
 3. **Derating and model-validity checks.** Each limit is bound to its equipment owner, and each model is used only inside its stated envelope.
 
 **Enrolled with every implementation change:**
+
 - strict native typing and linting;
 - native documentation;
 - meaningful statement and branch coverage;
 - affected boundary tests and benchmarks.
 
 **Requires its own evidence and explicit approval:**
+
 - supplier approval, through Circuit Manufacturing;
 - the first hardware design library, which brings the CERN-OHL-S-2.0 licence text and its REUSE annotations;
 - public activation and release.
