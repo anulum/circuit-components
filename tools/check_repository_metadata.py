@@ -22,7 +22,7 @@ REPOSITORY_NAME = "CIRCUIT-COMPONENTS"
 LIFECYCLE = "public_repository"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/circuit-components"
-LOCK_SHA256 = "ee922a6e9e04cff7787869c14f659a26d093548d35809e0c1c3f09da0b217c97"
+LOCK_SHA256 = "f27a8cb87e3c498f0809944c37f4f7fd95be091d8db50e99011f1aac67f639bc"
 MAX_INPUT_BYTES = 1_048_576
 #: The five record schemas this repository plans to own and byte-host, in contract order.
 PLANNED_OWNED_SCHEMA_IDS = (
